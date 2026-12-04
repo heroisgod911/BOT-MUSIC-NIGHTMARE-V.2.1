@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (JANGAN upload token ke GitHub)
+.env
+.env.*
+!.env.example
+
+# Local fallback database & logs
+data/
+*.log
+npm-debug.log*
+
+# Tooling & OS files
+.ua/
+.understand-anything/
+.superpowers/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

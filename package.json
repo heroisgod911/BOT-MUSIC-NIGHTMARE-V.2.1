@@ -1,0 +1,42 @@
+{
+  "name": "hertod-bot",
+  "version": "1.0.0",
+  "description": "HERTOD BOT - Ultra-Lightweight Discord Music Bot (Zero-Bloat & Offloaded Lavalink)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --max-old-space-size=380 --optimize-for-size src/index.js",
+    "dev": "node --max-old-space-size=380 src/index.js",
+    "test": "node --test tests/bot.test.mjs",
+    "check:commands": "node --max-old-space-size=380 --optimize-for-size -e \"import('./src/commands/index.js').then(({ buildSlashCommandsJSON }) => { console.log('Slash commands:', buildSlashCommandsJSON().length); })\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heroisgod911/BOT-MUSIC-NIGHTMARE-V.2.1.git"
+  },
+  "homepage": "https://github.com/heroisgod911/BOT-MUSIC-NIGHTMARE-V.2.1#readme",
+  "bugs": {
+    "url": "https://github.com/heroisgod911/BOT-MUSIC-NIGHTMARE-V.2.1/issues"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "music-bot",
+    "lavalink",
+    "kazagumo",
+    "shoukaku",
+    "discord-js"
+  ],
+  "author": "heroisgod911",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "kazagumo": "^3.2.2",
+    "mongoose": "^8.8.0",
+    "shoukaku": "^4.1.1"
+  }
+}
