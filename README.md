@@ -1,5 +1,6 @@
 # HERTOD BOT (Ultra-Lightweight Edition)
-![Uploading image.png…]()
+<img width="1536" height="308" alt="1795311126571" src="https://github.com/user-attachments/assets/5edbec42-c791-4651-9e72-b25b07443983" />
+
 
 
 [![CI](https://github.com/heroisgod911/BOT-MUSIC-NIGHTMARE-V.2.1/actions/workflows/ci.yml/badge.svg)](https://github.com/heroisgod911/BOT-MUSIC-NIGHTMARE-V.2.1/actions/workflows/ci.yml)
